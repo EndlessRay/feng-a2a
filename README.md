@@ -1,3 +1,5 @@
+> **Moved.** This repository now lives in [github.com/EndlessRay/asha-benchmarks](https://github.com/EndlessRay/asha-benchmarks/tree/main/a2a/feng) under a2a/feng/, with its full commit history. This copy is archived read-only so published links keep working.
+
 # FENG — Falsification Engine by DNAi Systems
 
 **Popperian claim falsification as an API. No other agent offers this.**
